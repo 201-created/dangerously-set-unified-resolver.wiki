@@ -18,7 +18,7 @@ The `resolve.js` file can line in `app/resolver.js` or `src/resolver.js` while m
 
 ## expandLocalLookup
 
-Let's imagine a component called `my-input` which has a private, locally looked-up component called `my-button`. Lookup lookup currently works in the `dangerously-set-unified-resolver` as follows.
+Let's imagine a component called `my-input` which has a private, locally looked-up component called `my-button`. Local lookup currently works in the `dangerously-set-unified-resolver` as follows.
 
 1. Ember calls `expandLocalLookup('component:my-input', 'template:my-app/templates/src/ui/components/my-input/template/hbs')` and gets a return value of  `component:/my-app/components/my-input/my-button`. 
 2. Ember passes that return value to the `resolve` method without the 2nd `source` parameter, ie. `resolve(`component:/my-app/components/my-input/my-button`, undefined)`.
