@@ -29,3 +29,7 @@ Long term, we want to get rid of the call to local lookup and instead pass the s
 ```js
 `resolve('component:/my-app/components/my-input/my-button', 'template:/my-app/components/my-input')`
 ```
+
+### Demo App
+
+This is a demo app which has a mix of files in the module-unification and legacy file structures: https://github.com/201-created/--new-app-blueprint/tree/glimmer-resolver
