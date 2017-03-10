@@ -33,3 +33,7 @@ Long term, we want to get rid of the call to local lookup and instead pass the s
 ### Demo App
 
 This is a demo app which has a mix of files in the module-unification and legacy file structures: https://github.com/201-created/--new-app-blueprint/tree/glimmer-resolver
+
+### Issues
+
+ * template only private components do not work. (local lookup)
